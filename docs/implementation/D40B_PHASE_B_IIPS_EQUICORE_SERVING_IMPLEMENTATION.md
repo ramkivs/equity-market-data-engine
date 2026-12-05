@@ -32,8 +32,10 @@ retrieval validity-agnostic; D05 unamended).
   evidence shows. The owner-executed Windows M2 smoke evidence **has been received and verified**
   (§4B; branch `evidence/d40b-windows-m2-smoke-2026-11-25` @ `0127134`). The one exception is **A9,
   which is unmet as worded on the qualified M2** (zero `INVALID_CHECKDIGIT` rows under the governed
-  ISO 6166 classifier — W1-DIV-1; census verbatim in §4B). A9 is **not** reported as passed; its
-  disposition is an owner decision (§8 item 0/9). Final acceptance remains with the owner (Ramki).
+  ISO 6166 classifier — W1-DIV-1; census verbatim in §4B). A9 is **not** reported as passed; it
+  remains UNMET AS WORDED as the retained historical technical result. Its limitation was **accepted
+  by the owner on 2026-11-24 as part of Phase B closure** (§8 item 9), so no owner decision is open
+  and **Phase B is ACCEPTED AND CLOSED (2026-11-24)**.
 
 ## 2. What was implemented
 
@@ -122,8 +124,9 @@ Arena, and the rule that raw row-level payloads are not committed to this public
 (only JSON responses, logs and digests are returned).
 
 **Current status: COMPLETE AND MERGED — Phase B ACCEPTED AND CLOSED by the owner 2026-11-24.**
-This record is published on `main` via PR #9 (merge commit `5df3375e…`, 2026-12-05) and updated by
-PR #10. The M2-dependent portions of A2, A5, A7 and EC-AC-05 are verified and recorded in §5–§6.
+This record is published on `main` via PR #9 (merge commit `5df3375e…`, 2026-12-05), updated by
+PR #10 (merge commit `bed1272…`) and by PR #11 (merge commit `4c83ab9…`, which recorded the owner
+acceptance and closure of Phase B). The M2-dependent portions of A2, A5, A7 and EC-AC-05 are verified and recorded in §5–§6.
 **A9 is not attested on the qualified M2**: it is unmet as worded (W1-DIV-1; §4B/§8) —
 **A9 UNMET AS WORDED is retained unchanged** as the historical technical result. The owner accepted
 Phase B in full on **2026-11-24 with that limitation known**; it is therefore **not** an outstanding
@@ -239,9 +242,10 @@ host on **2026-11-24** (HTTP `Date` headers; the directory name carries `2026-11
 - The A9 **"invalid check digit"** leg: the qualified M2 contains **zero** `INVALID_CHECKDIGIT`
   rows (governed ISO 6166 classifier; W1-DIV-1); the 215,393 figure is a D03-tool artifact of a
   non-governed Luhn variant (`tools/d03_fixture_scan/d03_fixtures.py:82-118`). A9's smoke-pass leg
-  is satisfied; the instrument leg is **unsatisfiable on this package**. A disposition decision
-  (accept evidence-qualified result as unmet-as-worded, or re-word A9 by owner addendum) is
-  reserved to Ramki — see §8 item 0/9 and §10.
+  is satisfied; the instrument leg is **unsatisfiable on this package**. The disposition — accepting
+  the evidence-qualified result as unmet-as-worded — was **made by the owner on 2026-11-24 as part of
+  Phase B closure** (§8 item 9; §10). A9 therefore remains UNMET AS WORDED with its limitation
+  accepted; it is not an open decision.
 - Per-partition row counts on Windows (sweep was whole-package aggregated; sum-to-pin is the
   retention witness). The `manifest_entries: 4946` (verifier) vs `file_count: 4948` (index-info)
   difference is the same package (manifest digest pin match); count semantics to be confirmed by
@@ -311,8 +315,9 @@ or historical-record changes. `git diff --stat` at commit time is the binding fi
    (2026-11-25; §4B, branch `evidence/d40b-windows-m2-smoke-2026-11-25` @ `0127134`).** All
    M2-dependent legs (A2, A5, A7, EC-AC-01/03/04/05-M2, EC-AC-05) are evidenced and recorded in
    §5–§6. **A9 remains the one criterion not attested**: its invalid-checkdigit instrument leg is
-   unsatisfiable on the qualified M2 (§4B.2/§4B.3; §8 item 0) and its disposition is reserved to
-   the owner. Phase B acceptance is **not** claimed complete against A9 by this record.
+   unsatisfiable on the qualified M2 (§4B.2/§4B.3; §8 item 0) and its limitation was **accepted by the
+   owner on 2026-11-24** (§8 item 9) — so **Phase B is ACCEPTED AND CLOSED (2026-11-24) with A9
+   UNMET AS WORDED retained** as the historical technical result.
 2. **A1 executed-revision leg is re-recorded, not re-attested.** Commit `8ade8372e150…` / tree
    `8e1557de766d4c952be7261c4f72aa743f81de0b` come from D11/D12 durable evidence; this run cannot
    re-derive them from M2 bytes. The package's own recorded `repo_head` (`6a60583f…`) differs from
@@ -412,7 +417,7 @@ never a data event; rebuild reproduces identical digests (A5).
 - Evidence publication: branch `evidence/d40b-windows-m2-smoke-2026-11-25` @ `0127134`
   (`01271347715a4fd78e4408b88571f7334d77107a`), directory `evidence/D40B-Windows-M2-Smoke-2026-11-25/`.
 - **Phase B acceptance is recorded here, and M2 technical results are unchanged.** The record is
-  **COMPLETE AND MERGED** (PR #9, `5df3375e…`; PR #10, `bed1272…`), the smoke evidence is received and
+  **COMPLETE AND MERGED** (PR #9, `5df3375e…`; PR #10, `bed1272…`; PR #11, `4c83ab9…`), the smoke evidence is received and
   verified (§4B), and all A1–A10/EC-AC legs except A9 are recorded in §5–§6. **A9 is unmet as worded
   on the qualified M2 (§5-A9, §8 item 9) and remains so** — but its limitation was **accepted by the
   owner on 2026-11-24 as part of Phase B closure**, so it is not an open disposition. **Phase B is

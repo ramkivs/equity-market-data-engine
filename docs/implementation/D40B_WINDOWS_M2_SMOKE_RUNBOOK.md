@@ -5,7 +5,7 @@ physical, I5-qualified package `i4-20261008-M2` on the Windows custody host, and
 evidence Arena needs to update the acceptance matrix in the Phase B implementation record.
 
 **Status of this document.** Prepared 2026-11-24 (PR #8). Nothing in this runbook proves anything by
-itself; acceptance requires the owner to execute it and supply the captured outputs. **Executed and returned by the owner 2026-11-24; evidence published as commit `0127134` on branch `evidence/d40b-windows-m2-smoke-2026-11-25` and verified in the implementation record §4B (2026-11-25).** A1–A8/A10 and the M2 legs of EC-AC are evidenced there. **A9 is NOT attested as worded** — the owner-executed census found zero `INVALID_CHECKDIGIT` rows in the qualified M2 (`verdict-counts.txt`; W1-DIV-1); the single `INVALID_LEN` specimen was served verbatim with `isin_invalid_length` through the API. A9's disposition is reserved to Ramki. Final acceptance remains with the owner (Ramki).
+itself; acceptance requires the owner to execute it and supply the captured outputs. **Executed and returned by the owner 2026-11-24; evidence published as commit `0127134` on branch `evidence/d40b-windows-m2-smoke-2026-11-25` and verified in the implementation record §4B (2026-11-25).** A1–A8/A10 and the M2 legs of EC-AC are evidenced there. **A9 is NOT attested as worded** — the owner-executed census found zero `INVALID_CHECKDIGIT` rows in the qualified M2 (`verdict-counts.txt`; W1-DIV-1); the single `INVALID_LEN` specimen was served verbatim with `isin_invalid_length` through the API. A9's limitation was accepted by the owner on 2026-11-24 as part of Phase B closure — Phase B is ACCEPTED AND CLOSED; A9 remains UNMET AS WORDED as the retained historical result.
 
 **Honesty and custody rules.**
 
