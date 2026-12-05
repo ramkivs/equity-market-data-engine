@@ -17,6 +17,14 @@ retrieval validity-agnostic; D05 unamended).
   hosted, commercial, or multi-user deployment is authorized or claimed.
 - Raw-archive serving stays excluded (D40 EC-DEC-04 / D16-08; B5 `CHANGED-CONFLICT-UNRESOLVED`
   fail-closed). B5/B6 composites remain out of scope. Phase C is **not** authorized.
+- **Record status: COMPLETE AND MERGED (2026-12-05).** This record and the evidence it assesses are
+  on `main`: PR **#9 MERGED** as merge commit **`5df3375e63b03ce23bef981e33e4059a13adbaa3`** on
+  2026-12-05T05:57:30Z (commits `089fb63` Step 7/W1-DIV-1 runbook correction, `07a1168` evidence
+  verification + acceptance matrices). "COMPLETE AND MERGED" states that **this record is finished and
+  published** — it is **not** a claim that Phase B acceptance is closed. **A9 remains UNMET AS
+  WORDED** (§5-A9, §8 item 0/9) and Phase B final acceptance remains **reserved to the owner
+  (Ramki)**. Nothing here attests or implies IRR-AC-05 (a Phase C criterion owned by
+  `ramkivs/iips-review-recovered`); Phase C is outside this record's scope.
 - **Honesty binding:** no acceptance criterion in this record is claimed beyond what the recorded
   evidence shows. The owner-executed Windows M2 smoke evidence **has been received and verified**
   (§4B; branch `evidence/d40b-windows-m2-smoke-2026-11-25` @ `0127134`). The one exception is **A9,
@@ -110,10 +118,12 @@ It also specifies the evidence file location policy, the exact files the owner m
 Arena, and the rule that raw row-level payloads are not committed to this public repository
 (only JSON responses, logs and digests are returned).
 
-**Current status: owner Windows M2 evidence RECEIVED AND VERIFIED (see §4B).** The M2-dependent
+**Current status: COMPLETE AND MERGED — owner Windows M2 evidence RECEIVED AND VERIFIED (see §4B).**
+This record is published on `main` via PR #9 (merge commit `5df3375e…`, 2026-12-05). The M2-dependent
 portions of A2, A5, A7 and EC-AC-05 are verified and recorded in §5–§6. **A9 is not attested**:
-on the qualified M2 it is unmet as worded (W1-DIV-1; §4B/§8). Phase B acceptance is **not** claimed
-complete by this record; final acceptance is reserved to the owner (Ramki).
+on the qualified M2 it is unmet as worded (W1-DIV-1; §4B/§8) — **A9 UNMET AS WORDED is retained
+unchanged**. Phase B acceptance is **not** claimed complete by this record; final acceptance is
+reserved to the owner (Ramki).
 
 ## 4A. Authentication configuration — discrepancy resolved
 
@@ -390,11 +400,16 @@ never a data event; rebuild reproduces identical digests (A5).
   the PR targets `main`.
 - PR: **#8** (`https://github.com/ramkivs/equity-market-data-engine/pull/8`, **MERGED** 2026-11-24
   into `main` as `5101714`) and PR: **#9** (`https://github.com/ramkivs/equity-market-data-engine/pull/9`,
-  open — Step 7/W1-DIV-1 runbook correction and this Windows-evidence acceptance-matrix update).
+  **MERGED** 2026-12-05T05:57:30Z into `main` as **`5df3375e63b03ce23bef981e33e4059a13adbaa3`** —
+  Step 7/W1-DIV-1 runbook correction and this Windows-evidence acceptance-matrix update; constituent
+  commits `089fb63` and `07a1168`).
 - Evidence publication: branch `evidence/d40b-windows-m2-smoke-2026-11-25` @ `0127134`
   (`01271347715a4fd78e4408b88571f7334d77107a`), directory `evidence/D40B-Windows-M2-Smoke-2026-11-25/`.
-- **M2 acceptance is not attested by this record.** The smoke evidence is received and verified
-  (§4B) and all A1–A10/EC-AC legs except A9 are recorded in §5–§6 — but A9 is unmet as worded on the
-  qualified M2 (§8 item 9) and its disposition, like any final Phase B acceptance/closure
-  declaration, is **reserved to the owner (Ramki)**. No statement in this record constitutes
-  acceptance.
+- **M2 acceptance is not attested by this record.** The record is **COMPLETE AND MERGED** (PR #9,
+  `5df3375e…`), the smoke evidence is received and verified (§4B), and all A1–A10/EC-AC legs except A9
+  are recorded in §5–§6 — but **A9 is unmet as worded on the qualified M2 (§5-A9, §8 item 9)** and its
+  disposition, like any final Phase B acceptance/closure declaration, is **reserved to the owner
+  (Ramki)**. No statement in this record constitutes acceptance. In particular, this record makes
+  **no claim regarding IRR-AC-01..05**, which are Phase C criteria owned by
+  `ramkivs/iips-review-recovered` (Phase C implementation there is PR #651); **IRR-AC-05 is not
+  satisfied by, and is not implied by, anything in this record.**
