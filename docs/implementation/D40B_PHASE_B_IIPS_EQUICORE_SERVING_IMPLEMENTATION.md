@@ -21,10 +21,13 @@ retrieval validity-agnostic; D05 unamended).
   on `main`: PR **#9 MERGED** as merge commit **`5df3375e63b03ce23bef981e33e4059a13adbaa3`** on
   2026-12-05T05:57:30Z (commits `089fb63` Step 7/W1-DIV-1 runbook correction, `07a1168` evidence
   verification + acceptance matrices). "COMPLETE AND MERGED" states that **this record is finished and
-  published** — it is **not** a claim that Phase B acceptance is closed. **A9 remains UNMET AS
-  WORDED** (§5-A9, §8 item 0/9) and Phase B final acceptance remains **reserved to the owner
-  (Ramki)**. Nothing here attests or implies IRR-AC-05 (a Phase C criterion owned by
-  `ramkivs/iips-review-recovered`); Phase C is outside this record's scope.
+  published**. **Phase B was ACCEPTED AND CLOSED by the owner on 2026-11-24, with the known A9
+  limitation** (owner reconfirmed 2026-12-05). **A9 remains UNMET AS WORDED** (§5-A9, §8 item 9) as the
+  retained historical technical result; its limitation was accepted by the owner as part of Phase B
+  closure and is **not** an outstanding owner decision or a Phase B blocker. Nothing here attests or
+  implies IRR-AC-05 (a Phase C criterion owned by `ramkivs/iips-review-recovered`), which
+  **remains NOT SATISFIED** pending live EquiCore M2-to-IRR Node loopback E2E evidence; Phase C is
+  outside this record's scope.
 - **Honesty binding:** no acceptance criterion in this record is claimed beyond what the recorded
   evidence shows. The owner-executed Windows M2 smoke evidence **has been received and verified**
   (§4B; branch `evidence/d40b-windows-m2-smoke-2026-11-25` @ `0127134`). The one exception is **A9,
@@ -95,7 +98,7 @@ retrieval validity-agnostic; D05 unamended).
   execution plus remote `gh` inspection only.
 - 14 skipped tests are pre-existing skips unrelated to this change (present at baseline).
 
-## 4. Windows M2 verification handoff — owner-executed (A9 disposition open)
+## 4. Windows M2 verification handoff — owner-executed (A9 limitation accepted 2026-11-24)
 
 **Physical M2 verification must be performed by the owner on the local Windows machine.** The
 complete, executable PowerShell runbook is a standalone document:
@@ -118,12 +121,13 @@ It also specifies the evidence file location policy, the exact files the owner m
 Arena, and the rule that raw row-level payloads are not committed to this public repository
 (only JSON responses, logs and digests are returned).
 
-**Current status: COMPLETE AND MERGED — owner Windows M2 evidence RECEIVED AND VERIFIED (see §4B).**
-This record is published on `main` via PR #9 (merge commit `5df3375e…`, 2026-12-05). The M2-dependent
-portions of A2, A5, A7 and EC-AC-05 are verified and recorded in §5–§6. **A9 is not attested**:
-on the qualified M2 it is unmet as worded (W1-DIV-1; §4B/§8) — **A9 UNMET AS WORDED is retained
-unchanged**. Phase B acceptance is **not** claimed complete by this record; final acceptance is
-reserved to the owner (Ramki).
+**Current status: COMPLETE AND MERGED — Phase B ACCEPTED AND CLOSED by the owner 2026-11-24.**
+This record is published on `main` via PR #9 (merge commit `5df3375e…`, 2026-12-05) and updated by
+PR #10. The M2-dependent portions of A2, A5, A7 and EC-AC-05 are verified and recorded in §5–§6.
+**A9 is not attested on the qualified M2**: it is unmet as worded (W1-DIV-1; §4B/§8) —
+**A9 UNMET AS WORDED is retained unchanged** as the historical technical result. The owner accepted
+Phase B in full on **2026-11-24 with that limitation known**; it is therefore **not** an outstanding
+owner decision. EC-AC-01…05 remain **MET**, unchanged.
 
 ## 4A. Authentication configuration — discrepancy resolved
 
@@ -331,7 +335,9 @@ or historical-record changes. `git diff --stat` at commit time is the binding fi
    noted to owner; left unedited here (D40 is preserved verbatim except §3's authorized §5.6 edit).
 8. `.github/workflows/` remains absent; no CI is claimed (A10).
 
-9. **A9 disposition open — owner decision required (blocker for any Phase B completion claim).**
+9. **A9 disposition — ACCEPTED BY THE OWNER 2026-11-24 as part of Phase B closure.** Not an
+   outstanding owner decision and not a Phase B blocker. **A9 remains UNMET AS WORDED** as the
+   retained historical technical result (W1-DIV-1).
    The owner-executed census proves the qualified M2 carries zero `INVALID_CHECKDIGIT` rows and one
    `INVALID_LEN` row; the latter is served verbatim with `isin_invalid_length` (A4/A9 objective
    met on the real population). A9 as worded in D40 §5.5 cannot be attested. Options, owner's sole
@@ -405,11 +411,13 @@ never a data event; rebuild reproduces identical digests (A5).
   commits `089fb63` and `07a1168`).
 - Evidence publication: branch `evidence/d40b-windows-m2-smoke-2026-11-25` @ `0127134`
   (`01271347715a4fd78e4408b88571f7334d77107a`), directory `evidence/D40B-Windows-M2-Smoke-2026-11-25/`.
-- **M2 acceptance is not attested by this record.** The record is **COMPLETE AND MERGED** (PR #9,
-  `5df3375e…`), the smoke evidence is received and verified (§4B), and all A1–A10/EC-AC legs except A9
-  are recorded in §5–§6 — but **A9 is unmet as worded on the qualified M2 (§5-A9, §8 item 9)** and its
-  disposition, like any final Phase B acceptance/closure declaration, is **reserved to the owner
-  (Ramki)**. No statement in this record constitutes acceptance. In particular, this record makes
-  **no claim regarding IRR-AC-01..05**, which are Phase C criteria owned by
-  `ramkivs/iips-review-recovered` (Phase C implementation there is PR #651); **IRR-AC-05 is not
-  satisfied by, and is not implied by, anything in this record.**
+- **Phase B acceptance is recorded here, and M2 technical results are unchanged.** The record is
+  **COMPLETE AND MERGED** (PR #9, `5df3375e…`; PR #10, `bed1272…`), the smoke evidence is received and
+  verified (§4B), and all A1–A10/EC-AC legs except A9 are recorded in §5–§6. **A9 is unmet as worded
+  on the qualified M2 (§5-A9, §8 item 9) and remains so** — but its limitation was **accepted by the
+  owner on 2026-11-24 as part of Phase B closure**, so it is not an open disposition. **Phase B is
+  ACCEPTED AND CLOSED (2026-11-24).** In particular, this record makes **no claim regarding
+  IRR-AC-01..05**, which are Phase C criteria owned by `ramkivs/iips-review-recovered` (Phase C
+  implementation there is PR #651); **IRR-AC-05 remains NOT SATISFIED**, pending live EquiCore
+  M2-to-IRR Node loopback E2E evidence, and is not satisfied by, or implied by, anything in this
+  record.
